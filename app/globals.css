@@ -1,0 +1,85 @@
+/* בסיס ורכיבים משותפים. הערכים כולם מ-tokens.css */
+:root { --strip: 34px; --bar: 68px; --head: calc(var(--strip) + var(--bar)); --ray: rgba(248, 244, 239, 0.22); --dark-2: #D3C8BD; --dark-line: #6A625A; --dark-up: #3E3934; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: calc(var(--bar) + 20px); -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; background: var(--bg); scrollbar-color: var(--sage) var(--bg); }
+body { background: var(--bg); color: var(--ink); font: 400 var(--t4) / 1.65 var(--f-text); overflow-x: clip; text-wrap: pretty; -webkit-font-smoothing: antialiased; }
+::selection { background: var(--light); color: var(--ink); }
+img { display: block; object-fit: cover; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+a { color: inherit; touch-action: manipulation; }
+ul, ol { list-style: none; padding: 0; }
+fieldset { border: 0; padding: 0; min-width: 0; }
+dd { margin: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+[tabindex="-1"]:focus { outline: none; }
+.dark :focus-visible, .face :focus-visible { outline-color: var(--light); }
+.ticket :focus-visible { outline-color: var(--accent); }
+
+h1, h2, .ttl { font-family: var(--f-title); font-weight: 300; font-stretch: 62.5%; line-height: 0.96; text-wrap: balance; }
+h2 { font-size: var(--t2); }
+h3 { font-family: var(--f-title); font-weight: 300; font-stretch: 62.5%; font-size: var(--t3); line-height: 1.1; }
+.sm { font-size: var(--t5); line-height: 1.5; }
+.mut { color: var(--ink-2); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; top: 10px; right: 10px; z-index: 99; background: var(--ink); color: var(--bg); padding: 12px 20px; transform: translateY(-200%); }
+.skip:focus { transform: none; }
+.logo-beam { fill: var(--logo-beam, var(--blush)); }
+.cut { clip-path: polygon(calc(var(--cut) * 0.577) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cut)); }
+.dark { background: var(--ink); color: var(--bg); --logo-beam: var(--light); }
+.sec { padding: var(--s-out) var(--s-in); }
+.lh { margin-bottom: var(--s-group); }
+.lh h2 { margin: 14px 0 16px; max-width: 18ch; }
+.lh p { max-width: 52ch; }
+
+/* השעה: חוט הזהב */
+.hour { display: inline-flex; align-items: center; gap: 14px; font-size: var(--t5); line-height: 1.4; font-variant-numeric: tabular-nums; }
+.hour::before { content: ""; width: 9px; height: 26px; margin-inline: 6px; background: var(--blush); transform: skewX(var(--beam)); }
+
+/* פעולות */
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; }
+.btn { position: relative; overflow: hidden; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 30px; border: 0; border-radius: var(--r-pill); background: var(--accent); color: var(--bg); font-weight: 500; line-height: 1.2; text-decoration: none; transition: transform 160ms var(--ease), background-color var(--d-touch); }
+.btn::before { content: ""; position: absolute; z-index: -1; inset: 0 0 0 auto; width: 46%; background: var(--ray); transform: translateX(190%) skewX(var(--beam)); }
+.btn:active { transform: scale(0.97); background: var(--accent-press); }
+.btn.wide { width: 100%; }
+.btn.on-dark { background: var(--light); color: var(--ink); }
+.btn.on-dark:active { background: var(--line); }
+.lnk, .inl { background: none; border: 0; padding: 0; text-align: start; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.lnk { display: inline-block; min-height: 44px; padding: 8px 0; font-weight: 500; color: var(--accent); transition: text-decoration-thickness var(--d-touch); }
+.lnk:active { opacity: 0.7; }
+.inl { text-underline-offset: 4px; }
+.dark .lnk { color: var(--light); }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip { min-height: 46px; padding: 8px 20px; border: 1px solid currentColor; border-radius: var(--r-pill); background: transparent; transition: background-color var(--d-touch), color var(--d-touch), transform 160ms var(--ease); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.chip:active { transform: scale(0.97); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* שדה */
+.fld { position: relative; }
+.fld label { display: block; font-size: var(--t5); color: var(--ink-2); }
+.fld input { width: 100%; min-height: 46px; padding: 6px 0; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; outline: 0; font-size: 1.1875rem; text-align: right; caret-color: var(--accent); }
+.fld input::placeholder { color: var(--ink-2); opacity: 0.75; }
+.fld::after { content: ""; position: absolute; inset-inline: 0; top: calc(1.55em + 44px); height: 3px; background: var(--accent); transform: scaleX(0); transform-origin: right; transition: transform 300ms var(--ease); }
+.fld:focus-within::after { transform: none; }
+.fld[data-bad] input { border-color: var(--error); }
+.er { min-height: 1.5em; margin-top: 6px; font-size: var(--t5); line-height: 1.5; font-weight: 500; color: var(--error); }
+
+.toast { position: fixed; z-index: 60; bottom: calc(22px + env(safe-area-inset-bottom)); left: 50%; width: max-content; max-width: calc(100vw - 32px); padding: 14px 24px; background: var(--ink); color: var(--bg); border: 1px solid var(--light); font-size: var(--t5); line-height: 1.5; visibility: hidden; opacity: 0; transform: translate(-50%, 16px); transition: opacity 200ms, transform 300ms var(--ease), visibility 200ms; }
+.toast.on { visibility: visible; opacity: 1; transform: translate(-50%, 0); }
+
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover::before { transform: translateX(-340%) skewX(var(--beam)); transition: transform 620ms var(--ease); }
+  .lnk:hover, .inl:hover { text-decoration-thickness: 3px; }
+  .chip:not([aria-pressed="true"], :disabled):hover { background: var(--light); color: var(--ink); }
+}
+
+.lost { min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 20px; padding: var(--s-in); text-align: center; background: var(--ink); color: var(--bg); --logo-beam: var(--light); }
+.lost h1 { font-size: var(--t1); line-height: 0.84; }
+.lost-logo { width: 140px; }
+.lost .btn { background: var(--light); color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
+}
