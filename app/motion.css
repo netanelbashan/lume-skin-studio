@@ -1,0 +1,73 @@
+/* תנועה (רמה 2). הכל נכבה ב-prefers-reduced-motion, והאתר נשאר כמו שהיה */
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+html.lenis { scroll-behavior: auto; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+
+/* שורות שעולות מתוך מסכה: מרווח לאותיות שיורדות מתחת לשורה (ק, ך, ץ) ולניקוד */
+.m-line-mask { padding-block: 0.14em; margin-block: -0.14em; }
+
+/* ההירו מוסתר רגע עד שהתנועה מתחילה, ונחשף לבד אחרי 3 שניות אם הסקריפט לא רץ */
+.m .hero h1, .m .hero-go > *, .m .hero-hours, .m .dapple-stop { visibility: hidden; animation: m-show 0s 3s forwards; }
+@keyframes m-show { to { visibility: visible; } }
+
+/* מסגרות של תמונות שזזות בעומק */
+.noa-img, .line-img, .words-img, .care-img, .n-img, .room-img, .shelf-img, .v-img, .zig-img, .t-img, .c-img { overflow: hidden; }
+
+/* 09:00 אור דרך עלים */
+.dapple { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; --mx: 0; --my: 0;
+  -webkit-mask-image: linear-gradient(to left, transparent 30%, #000 58%); mask-image: linear-gradient(to left, transparent 30%, #000 58%);
+  animation: dapple-in 2.4s var(--ease) 1.6s both; }
+.seen .dapple { animation-delay: 0.3s; }
+@keyframes dapple-in { from { opacity: 0; } }
+.dl { position: absolute; inset: -12%; transform: translate3d(calc(var(--mx) * var(--d) * 1px), calc(var(--my) * var(--d) * 1px), 0); }
+.dl::before { content: ""; position: absolute; inset: 0; background: var(--img) center / 100% 100% no-repeat; animation: var(--sway) var(--t) ease-in-out infinite alternate, flicker var(--f) ease-in-out infinite alternate; }
+.dl-shade { --img: url("./dapple/shade.svg"); --d: 18; --t: 11s; --f: 7s; --sway: sway-a; mix-blend-mode: multiply; opacity: 0.3; }
+.dl-glow { --img: url("./dapple/glow.svg"); --d: 34; --t: 9s; --f: 5.5s; --sway: sway-b; mix-blend-mode: soft-light; opacity: 1; }
+.dl-flecks { --img: url("./dapple/flecks.svg"); --d: 56; --t: 7s; --f: 3.8s; --sway: sway-a; mix-blend-mode: screen; opacity: 0.5; }
+@keyframes sway-a { from { transform: translate3d(-1.6%, -0.8%, 0) rotate(-0.8deg); } to { transform: translate3d(1.4%, 1%, 0) rotate(0.9deg); } }
+@keyframes sway-b { from { transform: translate3d(1.2%, -1%, 0) scale(1.02); } to { transform: translate3d(-1.5%, 0.9%, 0) scale(0.99); } }
+@keyframes flicker { 0% { opacity: 1; } 40% { opacity: 0.62; } 70% { opacity: 0.92; } 100% { opacity: 0.74; } }
+.dapple.off .dl::before, .dapple.still .dl::before { animation-play-state: paused; }
+
+.dapple-stop { position: absolute; z-index: 3; left: var(--s-in); bottom: calc(clamp(20px, 5svh, 56px) + 62px); display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 14px 6px 16px; background: rgba(248, 244, 239, 0.86); border: 0; border-radius: 0; color: var(--ink); font-size: 0.9375rem; }
+.ic-pause, .ic-play { position: relative; width: 10px; height: 12px; }
+.ic-pause { border-inline: 3px solid currentColor; }
+.ic-play { border-block: 6px solid transparent; border-right: 10px solid currentColor; width: 0; height: 0; }
+@media (hover: hover) and (pointer: fine) { .dapple-stop:hover { background: var(--light); } }
+
+/* 15:00 ציר הביקור נמתח מימין */
+.line { border-top-color: transparent; background: linear-gradient(var(--ink), var(--ink)) right top / calc(var(--draw, 1) * 100%) 1px no-repeat; }
+
+/* 19:00 קרן אחרונה */
+.book { overflow: hidden; isolation: isolate; }
+.book::before { content: ""; position: absolute; z-index: -1; inset: -20% auto -20% 0; width: 34vw; background: linear-gradient(90deg, rgba(234, 224, 196, 0), rgba(234, 224, 196, 0.14) 50%, rgba(234, 224, 196, 0)); transform: translateX(140vw) skewX(var(--beam)); pointer-events: none; }
+.book.lit::before { animation: book-ray 2.6s cubic-bezier(0.4, 0, 0.2, 1) both; }
+@keyframes book-ray { to { transform: translateX(-60vw) skewX(var(--beam)); } }
+
+@media (max-width: 1100px) {
+  .line { border-inline-start-color: transparent; background-position: right top; background-size: 1px calc(var(--draw, 1) * 100%); }
+}
+@media (max-width: 900px) {
+  .dapple { -webkit-mask-image: none; mask-image: none; }
+  .dapple-stop { bottom: auto; top: 12px; left: 12px; padding: 4px 12px; font-size: 0.875rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dl::before { animation: none; }
+  .dapple { animation: none; }
+  .dapple-stop { display: none; }
+  .book::before { display: none; }
+}
+
+/* חותמת */
+.stamp { display: inline-block; width: var(--size, 132px); aspect-ratio: 1; color: var(--accent); font-family: var(--f-text); pointer-events: none; }
+.stamp svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.gift-stamp { position: absolute; z-index: 2; right: -34px; top: -46px; --size: clamp(104px, 9.4vw, 140px); }
+.foot-stamp { justify-self: end; align-self: start; --size: 118px; margin-top: -10px; }
+@media (max-width: 900px) {
+  .gift-stamp { right: 8px; top: -40px; --size: 92px; }
+  .foot-stamp { grid-column: 1 / -1; justify-self: start; --size: 96px; }
+}

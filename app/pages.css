@@ -81,6 +81,7 @@
 
 /* שאלון */
 .quiz-page { min-height: calc(100svh - var(--head)); }
+.quiz-page .quiz h1 { font-size: var(--t2); line-height: 0.96; margin: 10px 0 28px; max-width: 15ch; }
 
 /* תור ותודה */
 .book-page { min-height: calc(100svh - var(--head)); padding-top: clamp(24px, 5.5svh, 60px); }

@@ -5,11 +5,14 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Logo from "@/components/Logo";
 import MobileBar from "@/components/MobileBar";
+import Motion from "@/components/Motion";
+import SmoothScroll from "@/components/SmoothScroll";
 import { INDEXABLE, SITE_URL } from "@/lib/site";
 import "./tokens.css";
 import "./globals.css";
 import "./home.css";
 import "./pages.css";
+import "./motion.css";
 
 const title = Noto_Serif_Hebrew({ subsets: ["hebrew", "latin"], axes: ["wdth"], variable: "--font-title", display: "swap" });
 const text = IBM_Plex_Sans_Hebrew({ subsets: ["hebrew", "latin"], weight: ["400", "500"], variable: "--font-text", display: "swap" });
@@ -28,13 +31,15 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#F8F4EF" };
 
 // לואודר פעם אחת בביקור. רץ לפני הציור הראשון, ובלי סקריפט הלואודר נעלם לבד ב-CSS.
-const once = `try{if(sessionStorage.lume)document.documentElement.classList.add("seen");sessionStorage.lume=1}catch(e){}`;
+// m: יש תנועה, וההירו מחכה לה (נחשף לבד אחרי 3 שניות אם הסקריפט לא רץ)
+const once = `try{var h=document.documentElement;if(matchMedia("(prefers-reduced-motion: no-preference)").matches)h.classList.add("m");if(sessionStorage.lume)h.classList.add("seen");sessionStorage.lume=1}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="he" dir="rtl" data-scroll-behavior="smooth" className={`${title.variable} ${text.variable} ${hand.variable}`} suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: once }} /></head>
       <body>
+        <SmoothScroll>
         <DemoProvider>
           <div className="loader" aria-hidden="true"><Logo label={false} /><i /></div>
           <a className="skip" href="#main">דלגו לתוכן</a>
@@ -42,7 +47,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main" tabIndex={-1}>{children}</main>
           <Footer />
           <MobileBar />
+          <Motion />
         </DemoProvider>
+        </SmoothScroll>
       </body>
     </html>
   );

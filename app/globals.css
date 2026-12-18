@@ -48,6 +48,8 @@ h3 { font-family: var(--f-title); font-weight: 300; font-stretch: 62.5%; font-si
 .lnk { display: inline-block; min-height: 44px; padding: 8px 0; font-weight: 500; color: var(--accent); transition: text-decoration-thickness var(--d-touch); }
 .lnk:active { opacity: 0.7; }
 .inl { text-underline-offset: 4px; }
+/* ריחוף: פס אור בהטיה של 30° נמתח מימין מתחת לקישור, כמו בתפריט */
+.lnk, .inl, .foot-cols li a { background: linear-gradient(120deg, transparent 0.3em, var(--light) 0.3em calc(100% - 0.3em), transparent calc(100% - 0.3em)) right 88% / 0 0.5em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background-size 420ms var(--ease); }
 .dark .lnk { color: var(--light); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .chip { min-height: 46px; padding: 8px 20px; border: 1px solid currentColor; border-radius: var(--r-pill); background: transparent; transition: background-color var(--d-touch), color var(--d-touch), transform 160ms var(--ease); }
@@ -70,7 +72,8 @@ h3 { font-family: var(--f-title); font-weight: 300; font-stretch: 62.5%; font-si
 
 @media (hover: hover) and (pointer: fine) {
   .btn:hover::before { transform: translateX(-340%) skewX(var(--beam)); transition: transform 620ms var(--ease); }
-  .lnk:hover, .inl:hover { text-decoration-thickness: 3px; }
+  .lnk:hover, .inl:hover, .foot-cols li a:hover { background-size: 100% 0.5em; }
+  .dark .lnk:hover, .dark .inl:hover { background-size: 0 0.5em; text-decoration-thickness: 3px; }
   .chip:not([aria-pressed="true"], :disabled):hover { background: var(--light); color: var(--ink); }
 }
 

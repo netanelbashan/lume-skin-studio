@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import Booking from "@/components/Booking";
+import Dapple from "@/components/Dapple";
+import Stamp from "@/components/Stamp";
 import FaceLight from "@/components/FaceLight";
 import Logo from "@/components/Logo";
 import Quiz from "@/components/Quiz";
@@ -19,6 +21,7 @@ export default function Home() {
           <div className="hero-img">
             <Image src="/img/hero.webp" alt="אישה בשנות הארבעים בפרופיל, עיניים עצומות, אור בוקר חוצה את הלחי ואת קיר הטיח שמאחוריה" fill sizes="100vw" preload fetchPriority="high" />
             <i className="hero-ray" aria-hidden="true" />
+            <Dapple />
           </div>
           <div className="hero-text">
             <h1><span>עור שנראה</span> <span>טוב באור יום</span></h1>
@@ -27,7 +30,7 @@ export default function Home() {
               <div className="acts"><a className="btn" href="#book" data-cta="hero">לקביעת תור</a><a className="lnk" href="#quiz">לא בטוחה מה מתאים? שאלון של דקה</a></div>
             </div>
           </div>
-          <p className="hero-hours"><span className="hour">09:00</span><span>א׳-ה׳ 09:00-19:00, ו׳ 09:00-13:00</span></p>
+          <p className="hero-hours"><span className="hour">09:00</span></p>
         </section>
 
         <section id="why" data-hour="10:00" className="why sec">
@@ -55,7 +58,7 @@ export default function Home() {
 
         <section id="visit" data-hour="15:00" className="visit sec">
           <div className="lh"><Hour>15:00</Hour><h2>הביקור הראשון, דקה אחרי דקה</h2></div>
-          <ol className="line">
+          <ol className="line" data-layout-ok="הרקע הוא קו הציר שנמתח, לא קופסה">
             {VISIT.map((v, i) => (
               <li key={v.at}>
                 <p className="line-n"><b>{v.at}</b><span>{v.unit ?? "דק׳"}</span></p>
@@ -94,7 +97,7 @@ export default function Home() {
             <p className="sm">מחירים לדוגמה. איסוף מהקליניקה. <Link href="/shop">לכל המוצרים והסדרות</Link></p>
           </div>
           <div className="gift">
-            <div className="gift-img"><Image src="/img/voucher.webp" alt="שובר מתנה של LUMÉ עם מעטפה ירוקה על מפת פשתן" fill sizes="(max-width: 900px) 90vw, 34vw" /><div className="gift-on" aria-hidden="true"><Logo label={false} /><span className="ttl">טיפול אחד, במתנה</span></div></div>
+            <div className="gift-img"><Stamp className="gift-stamp" /><Image src="/img/voucher.webp" alt="שובר מתנה של LUMÉ עם מעטפה ירוקה על מפת פשתן" fill sizes="(max-width: 900px) 90vw, 34vw" /><div className="gift-on" aria-hidden="true"><Logo label={false} /><span className="ttl">טיפול אחד, במתנה</span></div></div>
             <div><h3>שובר מתנה</h3><p>בוחרים סכום או טיפול, ונועה כותבת את ההקדשה ביד.</p><Link className="lnk" href="/shop">ליצירת שובר</Link></div>
           </div>
         </section>

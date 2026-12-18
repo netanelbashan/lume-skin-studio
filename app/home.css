@@ -54,7 +54,7 @@
 .hero-go p { line-height: 1.5; }
 .hero-go .acts { order: -1; flex-direction: column; align-items: flex-start; gap: 4px; }
 .hero-go .lnk { min-height: 0; padding: 6px 0 0; font-size: var(--t5); }
-.hero-hours { position: absolute; z-index: 2; left: var(--s-in); bottom: clamp(20px, 5svh, 56px); display: flex; align-items: center; gap: 16px; padding: 8px 18px 8px 22px; background: var(--bg); font-size: var(--t5); line-height: 1.4; font-variant-numeric: tabular-nums; }
+.hero-hours { position: absolute; z-index: 2; left: var(--s-in); bottom: clamp(20px, 5svh, 56px); display: flex; align-items: center; gap: 16px; padding: 8px 18px 8px 12px; background: var(--bg); font-size: var(--t5); line-height: 1.4; font-variant-numeric: tabular-nums; }
 
 /* 10:00 למה כאן */
 .why { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s-group) var(--s-item); }
@@ -236,7 +236,6 @@
 }
 
 @media (min-width: 901px) and (max-width: 1240px) {
-  .hero-hours span:last-child { display: none; }
   .hero-go { grid-template-columns: auto minmax(0, 25ch); gap: 14px 24px; }
   .hero-go p { font-size: 1.0625rem; }
 }
@@ -272,8 +271,7 @@
   .hero-go p { font-size: 1.0625rem; }
   .hero-go .acts { order: 0; align-items: center; }
   .hero-go .btn { width: 100%; }
-  .hero-hours { bottom: auto; top: 12px; left: auto; right: 12px; padding: 5px 12px; }
-  .hero-hours .hour { display: none; }
+  .hero-hours { display: none; }
 
   .why h2 { font-size: min(17vw, 7rem); }
   .why-img { grid-column: 1 / -1; margin-inline-end: calc(var(--s-in) * -1); aspect-ratio: 4 / 3; }
