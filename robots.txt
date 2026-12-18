@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /
+
+Sitemap: https://netanelbashan.github.io/lume-skin-studio/sitemap.xml

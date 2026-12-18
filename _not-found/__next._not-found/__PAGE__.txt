@@ -1,0 +1,56 @@
+1:"$Sreact.fragment"
+2:"/lume-skin-studio/_next/static/chunks/3u22x57-8kn1n.js"
+3:"/lume-skin-studio/_next/static/chunks/2wvwe-6y-j7i-.js"
+4:I[47420,["$2","$3"],"default"]
+5:I[81910,["$2","$3"],"DemoProvider"]
+7:I[70119,["$2","$3"],"default"]
+8:I[39756,["$2","$3"],"default"]
+9:I[37457,["$2","$3"],"default"]
+a:I[22016,["$2","$3"],""]
+b:I[56691,["$2","$3"],"default"]
+c:I[80791,["$2","$3"],"default"]
+d:I[24100,["$2","$3"],"default"]
+14:I[97367,["$2","$3"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3"],"$1a"]
+:HL["/lume-skin-studio/_next/static/chunks/2g8zke-ys1610.css","style"]
+6:T637,M43 0V-32H70Q94 -32 110 -37Q125 -43 133 -60Q140 -77 140 -111V-603Q140 -638 133 -654Q125 -671 110 -677Q94 -682 70 -682H43V-714H304V-682H278Q255 -682 239 -677Q224 -672 216 -655Q208 -639 208 -605V-39H438Q466 -39 482 -49Q498 -59 504 -77Q511 -95 513 -119L521 -210H558L551 0Z M1052 10Q978 10 923 -12Q869 -35 840 -84Q810 -134 810 -215V-605Q810 -639 802 -655Q794 -672 779 -677Q763 -682 740 -682H714V-714H974V-682H948Q925 -682 909 -677Q893 -671 885 -654Q878 -638 878 -603V-210Q878 -117 928 -76Q978 -34 1060 -34Q1124 -34 1164 -58Q1205 -81 1224 -121Q1244 -162 1244 -212V-605Q1244 -639 1236 -655Q1228 -672 1212 -677Q1197 -682 1174 -682H1148V-714H1385V-682H1360Q1337 -682 1321 -677Q1305 -671 1297 -654Q1290 -638 1290 -603V-210Q1290 -145 1263 -95Q1236 -46 1184 -18Q1131 10 1052 10Z M1538 0V-32H1565Q1588 -32 1604 -37Q1620 -42 1627 -59Q1635 -75 1635 -109V-605Q1635 -639 1627 -655Q1620 -672 1604 -677Q1588 -682 1565 -682H1538V-714H1724L1959 -92L2193 -714H2376V-682H2350Q2327 -682 2311 -677Q2295 -671 2288 -654Q2280 -638 2280 -603V-111Q2280 -77 2288 -60Q2295 -43 2311 -37Q2327 -32 2350 -32H2376V0H2124V-32H2150Q2174 -32 2187 -37Q2201 -42 2208 -58Q2214 -74 2215 -106V-653L1971 0H1925L1680 -649V-111Q1680 -77 1686 -60Q1692 -43 1707 -37Q1721 -32 1745 -32H1761V0Z M2557 0V-32H2584Q2607 -32 2623 -37Q2639 -42 2646 -59Q2654 -75 2654 -109V-603Q2654 -638 2647 -654Q2639 -671 2624 -677Q2608 -682 2584 -682H2557V-714H3032L3038 -544H3001L2996 -599Q2995 -624 2988 -641Q2980 -657 2964 -666Q2949 -675 2921 -675H2722V-393H2964V-355H2722V-39H2950Q2979 -39 2995 -48Q3012 -57 3019 -74Q3027 -90 3029 -115L3035 -170H3072L3065 0Zf:X
+12:X
+12:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"lost","children":[["$","h1",null,{"children":"כאן כבר החשיך"}],["$","p",null,{"children":"העמוד הזה לא קיים, או שעבר למקום אחר."}],["$","$La",null,{"className":"btn","href":"/","children":"חזרה לדף הבית"}]]}],null,["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$f"}}]]
+10:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/lume-skin-studio/_next/static/chunks/2g8zke-ys1610.css","precedence":"next"}],["$","script","script-0",{"src":"/lume-skin-studio/_next/static/chunks/3u22x57-8kn1n.js","async":true}],["$","script","script-1",{"src":"/lume-skin-studio/_next/static/chunks/2wvwe-6y-j7i-.js","async":true}]],["$","html",null,{"lang":"he","dir":"rtl","data-scroll-behavior":"smooth","className":"Ytztma_variable l8JtFW_variable gkaBma_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var h=document.documentElement;if(matchMedia(\"(prefers-reduced-motion: no-preference)\").matches)h.classList.add(\"m\");if(sessionStorage.lume)h.classList.add(\"seen\");sessionStorage.lume=1}catch(e){}"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"children":[["$","div",null,{"className":"loader","aria-hidden":"true","children":[["$","svg",null,{"viewBox":"43 -1214 3099 1214","aria-hidden":true,"children":[["$","path",null,{"fill":"currentColor","d":"$6"}],["$","path",null,{"className":"logo-beam","d":"M2774 -784L2894 -784L3142 -1214L3022 -1214Z"}]]}],["$","i",null,{}]]}],["$","a",null,{"className":"skip","href":"#main","children":"דלגו לתוכן"}],["$","$L7",null,{}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","section",null,{"className":"lost","children":[["$","h1",null,{"children":"כאן כבר החשיך"}],["$","p",null,{"children":"העמוד הזה לא קיים, או שעבר למקום אחר."}],["$","$La",null,{"className":"btn","href":"/","children":"חזרה לדף הבית"}]]}],[]]}]}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]}]}]]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F8F4EF"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"העמוד לא נמצא | LUMÉ Skin Studio"}],["$","meta","1",{"name":"description","content":"טיפולי פנים שנועה ארבל מתאימה לעור שלך, בקליניקת בוטיק בתל אביב הישנה. אתר הדגמה של Bashan Digital."}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],"$L31"]}],"p":"$@32","v":null,"s":"$f"}},"u":"$@33","b":"JCXvldOmJOPjhyxbhcQIK"}
+34:I[27201,["$2","$3"],"IconMark"]
+16:null
+1c:["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]
+1d:["$","meta","3",{"property":"og:title","content":"עור שנראה טוב באור יום"}]
+1e:["$","meta","4",{"property":"og:description","content":"טיפולי פנים שנועה ארבל מתאימה לעור שלך, בקליניקת בוטיק בתל אביב הישנה. אתר הדגמה של Bashan Digital."}]
+1f:["$","meta","5",{"property":"og:url","content":"https://netanelbashan.github.io/lume-skin-studio/"}]
+20:["$","meta","6",{"property":"og:site_name","content":"LUMÉ Skin Studio"}]
+21:["$","meta","7",{"property":"og:locale","content":"he_IL"}]
+22:["$","meta","8",{"property":"og:image","content":"https://netanelbashan.github.io/lume-skin-studio/og.jpg"}]
+23:["$","meta","9",{"property":"og:image:width","content":"1200"}]
+24:["$","meta","10",{"property":"og:image:height","content":"630"}]
+25:["$","meta","11",{"property":"og:image:alt","content":"LUMÉ Skin Studio, אתר הדגמה של Bashan Digital"}]
+26:["$","meta","12",{"property":"og:type","content":"website"}]
+27:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+28:["$","meta","14",{"name":"twitter:title","content":"עור שנראה טוב באור יום"}]
+29:["$","meta","15",{"name":"twitter:description","content":"טיפולי פנים שנועה ארבל מתאימה לעור שלך, בקליניקת בוטיק בתל אביב הישנה. אתר הדגמה של Bashan Digital."}]
+2a:["$","meta","16",{"name":"twitter:image","content":"https://netanelbashan.github.io/lume-skin-studio/og.jpg"}]
+2b:["$","meta","17",{"name":"twitter:image:alt","content":"LUMÉ Skin Studio, אתר הדגמה של Bashan Digital"}]
+2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2e:["$","link","20",{"rel":"icon","href":"/lume-skin-studio/icon.svg?icon.2mreyrvckv7pc.svg","sizes":"any","type":"image/svg+xml"}]
+2f:["$","link","21",{"rel":"apple-touch-icon","href":"/lume-skin-studio/apple-icon.png?apple-icon.09ff89mna7kbs.png","sizes":"180x180","type":"image/png"}]
+30:["$","$L34","22",{}]
+31:["$","meta",null,{"name":"next-size-adjust","content":""}]
+f:300
+33:true
+f:C
+11:"$undefined"
+e:"$undefined"
+32:"$undefined"
+17:"$undefined"
